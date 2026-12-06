@@ -16,7 +16,7 @@ app.use(express.json());
 app.get("/", (req, res) => res.send("Blood Link API is running"));
 
 app.use("/api/donors", require("./routes/donorRoutes"));
-//app.use("/api/requests", require("./routes/requestRoutes"));
+app.use("/api/requests", require("./routes/requestRoutes"));
 //app.use("/api/stats", require("./routes/statsRoutes"));
 //app.use("/api/admin", require("./routes/adminRoutes"));
 
