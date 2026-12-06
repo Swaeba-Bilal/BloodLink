@@ -34,7 +34,7 @@ export default function Footer() {
         </div>
         <div className="copyright">
           &copy; {new Date().getFullYear()} Blood Link. All rights reserved.
-          <Link to="/admin/login" className="admin-link">Admin</Link>
+          
         </div>
       </div>
     </footer>

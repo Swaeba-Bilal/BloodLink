@@ -15,6 +15,7 @@ export default function Navbar() {
         <Link className="hide-mobile" to="/#compat">Compatibility</Link>
         <Link className="hide-mobile" to="/#about">About</Link>
         <Link to="/become-donor" className="btn out small">Become a donor</Link>
+        <Link to="/admin/login" className="nav-admin-btn">Admin</Link>
       </nav>
     </header>
   );
