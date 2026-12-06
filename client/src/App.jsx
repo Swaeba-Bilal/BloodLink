@@ -10,7 +10,7 @@ import Contact from "./pages/Contact.jsx";
 import Faq from "./pages/Faq.jsx";
 import Privacy from "./pages/Privacy.jsx";
 import Terms from "./pages/Terms.jsx";
-//import AdminLogin from "./pages/AdminLogin.jsx";
+import AdminLogin from "./pages/AdminLogin.jsx";
 //import AdminDashboard from "./pages/AdminDashboard.jsx";
 
 export default function App() {
@@ -27,7 +27,7 @@ export default function App() {
           <Route path="/faq" element={<Faq />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/terms" element={<Terms />} />
-          {/* <Route path="/admin/login" element={<AdminLogin />} /> */}
+          <Route path="/admin/login" element={<AdminLogin />} /> 
           {/* <Route path="/admin" element={<ProtectedRoute><AdminDashboard /></ProtectedRoute>} /> */}
         </Routes>
       </main>
