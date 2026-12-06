@@ -3,7 +3,7 @@ import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import ScrollToHash from "./components/ScrollToHash.jsx";
 //import ProtectedRoute from "./components/ProtectedRoute.jsx";
-//import Home from "./pages/Home.jsx";
+import Home from "./pages/Home.jsx";
 //import BecomeDonor from "./pages/BecomeDonor.jsx";
 //import EmergencyRequest from "./pages/EmergencyRequest.jsx";
 import Contact from "./pages/Contact.jsx";
@@ -20,7 +20,7 @@ export default function App() {
       <Navbar />
       <main>
         <Routes>
-          {/* <Route path="/" element={<Home />} /> */}
+          <Route path="/" element={<Home />} /> 
           {/* <Route path="/become-donor" element={<BecomeDonor />} /> */}
           {/* <Route path="/emergency" element={<EmergencyRequest />} /> */}
           <Route path="/contact" element={<Contact />} />
